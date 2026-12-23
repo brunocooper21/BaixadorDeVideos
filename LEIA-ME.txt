@@ -1,0 +1,37 @@
+BAIXADOR DE VÍDEOS 1.2.2 | Edição pública Windows 10/11 x64
+================================================================
+
+Projeto gratuito de código aberto | GNU GPL versão 3 ou posterior.
+
+AVISO IMPORTANTE
+Use somente conteúdo cujo download esteja autorizado pelos titulares
+e permitido pela plataforma ou pela legislação aplicável. Vídeo público
+não significa download autorizado. No YouTube, respeite seus termos:
+https://www.youtube.com/t/terms
+Não utilize o programa para conteúdo privado, pago ou protegido; não
+contorne mecanismos de acesso. O app não faz login, não importa cookies,
+não remove DRM e não verifica automaticamente as licenças dos vídeos.
+
+1. Extraia o ZIP, abra o instalador e execute o atalho Baixador de Vídeos Público.
+   Esta edição instala separadamente e preserva seus arquivos e versões anteriores.
+2. Clique em Instalar dependências se necessário. O winget instala yt-dlp,
+   FFmpeg e Deno à parte; não é necessário instalar Python no Windows.
+3. Outros sites: modo padrão. Cole links diretos de MP4, WebM, M4V, MOV,
+   MKV ou AVI que ofereçam download permitido. Um por linha em lote,
+   até 500. Não aceita páginas de streaming, tokens ou credenciais.
+4. YouTube: vídeo individual, lote ou playlist, apenas quando a obtenção
+   estiver autorizada de acordo com as regras do serviço. Até 1080p se disponível.
+5. Escolha Local do arquivo, confira nomes, clique em Baixar e confirme
+   a autorização de download. Abra o registro se ocorrerem pendências.
+6. Abrir local mostra os arquivos. Downloads existentes não são sobrescritos.
+   Desinstalar não apaga vídeos ou dependências.
+
+As dependências mantêm suas próprias licenças. Consulte LICENSE,
+AVISOS-TERCEIROS.txt e NSIS-COPYRIGHT.txt. Este projeto não é afiliado
+ao YouTube nem às ferramentas utilizadas. Nenhum vídeo é distribuído aqui.
+A licença do software não autoriza o download ou a redistribuição de vídeos.
+
+Teste de laboratório aprovado com vídeos sintéticos próprios e arquivos
+diretos. A interface e a instalação desta edição ainda precisam de teste
+em Windows real. Consulte README.md no repositório:
+https://github.com/brunocooper21/BaixadorDeVideos

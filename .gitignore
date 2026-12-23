@@ -1,0 +1,13 @@
+bin/
+obj/
+*.exe
+*.dll
+*.pdb
+*.zip
+__pycache__/
+*.mp4
+*.webm
+*.mkv
+*.mov
+*.part
+*.log

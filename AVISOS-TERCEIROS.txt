@@ -1,0 +1,30 @@
+Baixador de Vídeos — Avisos de licenças e componentes
+
+Código próprio: GNU GPL versão 3 ou posterior, conforme LICENSE.
+Download oficial gratuito. A GPL permite redistribuição conforme seus termos.
+
+O instalador inclui o código compilado do aplicativo, o runtime do instalador
+NSIS e sua documentação. Consulte NSIS-COPYRIGHT.txt e:
+https://nsis.sourceforge.io/License
+
+Os componentes abaixo NÃO são incorporados ao instalador nem ao executável
+do aplicativo. São instalações independentes feitas pelo winget, com a
+confirmação do usuário, e mantêm suas respectivas licenças:
+
+yt-dlp — código principal Unlicense; os executáveis podem conter
+componentes de terceiros sob outras licenças.
+https://github.com/yt-dlp/yt-dlp/blob/master/LICENSE
+https://github.com/yt-dlp/yt-dlp/blob/master/THIRD_PARTY_LICENSES.txt
+
+FFmpeg — a licença depende da compilação (LGPL/GPL e componentes opcionais).
+https://ffmpeg.org/legal.html
+O pacote winget utilizado é Gyan.FFmpeg.
+
+Deno — MIT, com avisos e componentes de terceiros.
+https://github.com/denoland/deno/blob/main/LICENSE.md
+
+Não há afiliação ou endosso de YouTube, Google, yt-dlp, FFmpeg ou Deno.
+Nenhuma obra audiovisual de terceiros está incluída. A visibilidade de um
+vídeo não comprova direitos de download; respeite as licenças, direitos dos
+titulares, a legislação e os termos do serviço.
+https://www.youtube.com/t/terms

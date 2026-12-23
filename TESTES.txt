@@ -1,0 +1,7 @@
+Edição pública do Baixador de Vídeos 1.2.2
+- Compilação Windows x64 com C# Roslyn e avisos como erros: aprovada.
+- Validação de URLs, lote, nomes, opções de download e textos de autorização dos cinco modos: aprovada.
+- Integração com yt-dlp e FFmpeg em servidor local próprio: um vídeo e lote de dois arquivos, SHA-256 idênticos aos originais e decodificação completa: aprovados.
+- Instalador NSIS extraído e arquivos conferidos.
+- Interface e instalação desta edição ainda não testadas em Windows real.
+- Nenhum filme, vídeo de terceiros, credencial ou cookie foi incluído.
